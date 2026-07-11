@@ -29,6 +29,7 @@ a {
     text-decoration: none;
 }
 
+
 header {
     position: fixed;
     top: 0;
@@ -62,9 +63,6 @@ nav a {
     display: flex;
     font-weight: 500;
 }
-nav a:hover {
-    color:aqua;
-}
 
 .logo img {
     height: 36px;
@@ -77,9 +75,6 @@ nav a:hover {
     border-radius: 10px;
     font-weight: 600;
 }
-.button:hover {
-    background:#1747b0;
-}
 
 
 
@@ -90,11 +85,9 @@ nav a:hover {
     margin-top: 80px;
     position: relative;
     height: 720px;
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     overflow: hidden;
 }
 
@@ -102,33 +95,31 @@ nav a:hover {
     z-index: 2;
     height: 700px;
     width: 900px;
-
     position: relative;
     text-align: center;
-
     color: white;
 }
-#hero-img {
-    position: absolute;
 
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
 .overlay {
     position: absolute;
     inset: 0;
 
-    background: linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.60));
+    background:
+        linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.60)),
+        url("./assets/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
     z-index: 1;
 }
 
 .hero-content h1 {
-    font-size: 80px;
-    font-width: 800;
+    font-size: 76px;
+    font-weight: 800;
     line-height: 1.1;
     margin-top: 100px;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
 }
 .hero-content h1 span {
     font-style: italic;
@@ -151,6 +142,7 @@ nav a:hover {
     border-radius: 12px;
     margin-top: 80px;
 }
+
 
 
 
@@ -210,10 +202,104 @@ section {
 
 
 
+
+
 section h2 {
     text-align: center;
     font-size: 56px;
     font-weight: 800;
     color: #111827;
     margin-bottom: 18px;
+}
+
+.sub {
+    text-align: center;
+    color: #6b7280;
+    font-size: 18px;
+    margin-bottom: 60px;
+}
+
+.price {
+    background: #ffffff;
+}
+.price-container {
+    display: grid;
+    grid-template-columns: repeat(3 , 1fr);
+    gap: 35px;
+    margin-top: 60px;
+}
+.price-box {
+    background: #e4e4e4;
+    border-radius: 18px;
+    padding: 45px 35px;
+    box-shadow: 0 10px 35px rgba(0,0,0,.08);
+}
+.price-box small{
+    color:#2563eb;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.price-box h3{
+    font-size:56px;
+    margin:18px 0 5px;
+    color:#111827;
+    font-weight:900;
+}
+
+.price-box span{
+    color:#6b7280;
+    display:block;
+    margin-bottom:30px;
+}
+
+.price-box ul{
+    margin-bottom:35px;
+}
+
+.price-box ul li{
+    margin-bottom:15px;
+    color:#121e31;
+    position:relative;
+    padding-left:25px;
+}
+.price-box ul li::before {
+    position: absolute;
+    left: 0;
+    content: "•";
+    color:#2563eb;
+    font-weight: bold;
+}
+
+.special {
+    background:#17294f;
+    color:#fff;
+}
+.special h3, .special small, .special ul li {
+    color: white;
+}
+/* .price-box ul li::before{
+    content:"✓";
+    position:absolute;
+    left:0;
+    color:#152c5f;
+    font-weight:bold;
+} */
+ .outline-button{
+    display:block;
+    text-align:center;
+    border:2px solid #2563eb;
+    color:#2563eb;
+    padding:15px;
+    border-radius:10px;
+    font-weight:700;
+}
+.solid-button{
+    display:block;
+    text-align:center;
+    background:rgb(62, 101, 241);
+    color:#f5f6f7;
+    padding:15px;
+    border-radius:10px;
+    font-weight:700;
 }
